@@ -52,7 +52,7 @@ This fork adds a **selectable multi-engine backend** (pick in Settings or with
 | **Whisper** *(opt-in)* | Highest accuracy, **multilingual** (one model covers ~all languages); heavier. |
 
 ## Download (Windows)
-Grab a build from the [Releases](https://github.com/neck0l/subsync/releases) page:
+Grab a build from the [Releases](https://github.com/nekiklokan/subsync/releases) page:
 - **Installer** (`subsync-*-setup.exe`) — Start-Menu shortcut + uninstaller.
 - **Portable** (`subsync-portable.exe`) — single file, no installation.
 
@@ -69,7 +69,7 @@ subsync --cli --engine vosk sync ^
     --ref  "movie.mkv"  --ref-stream-by-type audio --ref-lang eng ^
     --out  "movie.synced.srt"
 ```
-See the [wiki](https://github.com/neck0l/subsync/wiki) for the full
+See the [wiki](https://github.com/nekiklokan/subsync/wiki) for the full
 command-line reference, FAQ, asset/model format, and Python API.
 
 Speech models and dictionaries are downloaded on demand and stored per-user

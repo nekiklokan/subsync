@@ -1,5 +1,5 @@
 # SubSync installation
-Download the latest Windows builds from the [GitHub Releases page](https://github.com/neck0l/subsync/releases).
+Download the latest Windows builds from the [GitHub Releases page](https://github.com/nekiklokan/subsync/releases).
 
 ## Prerequisites
 - C++11 compatible compiler (or better C++14);

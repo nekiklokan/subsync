@@ -231,7 +231,7 @@ class SelfUpdaterAsset(Asset):
     verifies the installer signature on download).
     """
 
-    _GITHUB_API = 'https://api.github.com/repos/neck0l/subsync/releases/latest'
+    _GITHUB_API = 'https://api.github.com/repos/nekiklokan/subsync/releases/latest'
 
     def __init__(self, type, params):
         super().__init__(type, params)

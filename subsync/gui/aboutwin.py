@@ -32,11 +32,11 @@ class AboutWin(subsync.gui.layout.aboutwin.AboutWin):
         dlg.ShowModal()
 
     def onButtonWebsiteClick(self, event):
-        wx.LaunchDefaultBrowser('https://github.com/neck0l/subsync')
+        wx.LaunchDefaultBrowser('https://github.com/nekiklokan/subsync')
 
 
 credits='''Original author: Michał Szymaniak (sc0ty/subsync)
-Fork maintained by: neck0l
+Fork maintained by: nekiklokan
 License: GNU GPL v3.0
 
 FFmpeg - Copyright (c) the FFmpeg developers - LGPLv2.1 or later
